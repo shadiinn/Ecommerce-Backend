@@ -1,0 +1,24 @@
+<Solution>
+  <Folder Name="/Gateway/">
+    <Project Path="Gateway/SA.Gateway/SA.Gateway.csproj" />
+  </Folder>
+  <Folder Name="/Services/" />
+  <Folder Name="/Services/CatalogService/">
+    <Project Path="Services/CatalogService/Catalog.API/Catalog.API.csproj" />
+    <Project Path="Services/CatalogService/Catalog.Application/Catalog.Application.csproj" />
+    <Project Path="Services/CatalogService/Catalog.Domain/Catalog.Domain.csproj" />
+    <Project Path="Services/CatalogService/Catalog.Infrastructure/Catalog.Infrastructure.csproj" />
+  </Folder>
+  <Folder Name="/Services/CheckoutService/">
+    <Project Path="Services/CheckoutService/Checkout.API/Checkout.API.csproj" />
+    <Project Path="Services/CheckoutService/Checkout.Application/Checkout.Application.csproj" />
+    <Project Path="Services/CheckoutService/Checkout.Domain/Checkout.Domain.csproj" />
+    <Project Path="Services/CheckoutService/Checkout.Infrastructure/Checkout.Infrastructure.csproj" />
+  </Folder>
+  <Folder Name="/Services/IdentityService/">
+    <Project Path="Services/IdentityService/Identity.API/Identity.API.csproj" />
+    <Project Path="Services/IdentityService/Identity.Application/Identity.Application.csproj" />
+    <Project Path="Services/IdentityService/Identity.Domain/Identity.Domain.csproj" />
+    <Project Path="Services/IdentityService/Identity.Infrastructure/Identity.Infrastructure.csproj" />
+  </Folder>
+</Solution>
